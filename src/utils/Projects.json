@@ -1,6 +1,11 @@
 {
     "projects":[
        {
+          "name":"Power Bank Rental",
+          "link":"/charging",
+          "description":"A phone power bank rental business I built end to end: kiosk app, payments, station hardware integration and the customer site. Rent at a station, return to any station. "
+       },
+       {
           "name":"Neon Wordle",
           "link":"https://github.com/kareemIt/Neon-Wordle",
           "description":"So, I basically took Wordle apart, sprinkled a bit of magic, and turned it into this lively React app. It's like the game met a neon carnival and they hit it off – the challenge is still there, but now it's all flashy and fun! "
