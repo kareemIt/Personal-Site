@@ -1,0 +1,8 @@
+# Netlify must always run a fresh build: the committed build/ folder is stale (its _redirects has no /charging).
+# This file overrides the build settings in the Netlify UI. Verified locally 2026-12-15: CI=true npm run build (Node 22).
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "22"
