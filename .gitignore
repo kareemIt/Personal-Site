@@ -1,1 +1,3 @@
 node_modules
+# Netlify builds fresh (netlify.toml); a committed build/ goes stale.
+/build
